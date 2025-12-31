@@ -1,0 +1,327 @@
+{
+    "height": 25, 
+    "spacing": 0, 
+
+
+  "modules-left": [
+    "custom/div_left_solid_dark1",
+    "custom/dragon",
+    "hyprland/workspaces",
+    "custom/div_right_solid_dark_blur_back",
+
+    "hyprland/window",
+    "custom/div_right_blur",
+  ],
+
+
+  "modules-center": [
+    "custom/spotify-color",
+
+    "custom/div_left_solid_dark2",
+    "custom/back",
+    "custom/play-pause",
+    "custom/next",
+    "custom/div_right_solid_dark_blur_back",
+
+    "image#song-artwork",
+    "custom/music",
+    "custom/wayves",
+    "custom/div_right_blur"
+  ],
+
+
+  "modules-right": [
+    "custom/div_left_blur",
+    "hyprland/language",
+
+    "custom/div_left_solid_alt3_blur_back",
+    "tray",
+
+    "custom/div_left_solid_alt2_alt3_back",
+    "clock",
+
+    "custom/div_left_solid_alt1_alt2_back",
+    "pulseaudio",
+
+    "custom/div_left_solid_dark_alt1_back",
+    "custom/notification",
+    "custom/div_right_solid_dark",
+  ],
+
+
+
+
+"custom/div_left_solid_alt3_blur_back": {
+		"format": "",
+		"tooltip": false
+	},
+"custom/div_left_solid_dark_alt1_back": {
+		"format": "",
+		"tooltip": false
+	},
+"custom/div_left_solid_alt1_alt2_back": {
+		"format": "",
+		"tooltip": false
+	},
+"custom/div_left_solid_alt2_alt3_back": {
+		"format": "",
+		"tooltip": false
+	},
+
+
+
+
+
+
+
+
+"custom/div_left_solid_dark_blur_back": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_right_solid_dark_blur_back": {
+		"format": "",
+		"tooltip": false
+	},
+	
+"custom/div_left_solid_dark1": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_left_solid_dark2": {
+		"format": "",
+		"tooltip": false
+	},
+"custom/dragon": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_right_solid_dark": {
+		"format": "",
+		"tooltip": false
+	},
+	
+"custom/div_left_blur": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_right_blur": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_right_solid_alt_blur_back": {
+		"format": "",
+		"tooltip": false
+
+},
+
+"custom/div_left_solid_alt_blur_back": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div-right_solid_alt_blur_back": {
+		"format": "",
+		"tooltip": false
+	},
+	
+	
+"custom/div_left_solid_dark_alt_back": {
+		"format": "",
+		"tooltip": false
+	},
+
+"custom/div_right_solid_dark_alt_back": {
+		"format": "",
+		"tooltip": false
+	},
+
+
+
+    // Modules configuration
+"hyprland/language": {
+  "format": "{}",
+  "format-en": "US",
+  "format-latam": "ES"
+},
+"pulseaudio": {
+	"format": "{volume}% {icon}",
+	"format-bluetooth": "{volume}% {icon}",
+	"format-muted": "",
+	"format-icons": {
+		"alsa_output.pci-0000_00_1f.3.analog-stereo": "",
+		"alsa_output.pci-0000_00_1f.3.analog-stereo-muted": "",
+		"headphones": "",
+		"handsfree": "",
+		"headset": "",
+		"phone": "",
+		"phone-muted": "",
+		"portable": "",
+		"car": "",
+		"default": ["", ""]
+	},
+	"scroll-step": 1,
+	"on-click": "pavucontrol"
+},
+
+
+	"custom/wayves": {
+	    "format": "{}",
+	    "exec": "python ~/wayves/wayves.py -o cava -i cava -a cava"
+	},
+   
+
+"custom/spotify-color": {
+  "exec": "~/.config/waybar/spotifyColor.sh",
+  "interval": 1,
+  "format": ""
+},
+
+	
+	"image#song-artwork": {
+		"exec": "/home/capytangel/.config/waybar/songArtwork.sh",
+    "size": 34,
+    "interval": 1
+	},
+
+	"custom/back": {
+	  	"on-click": "playerctl --player=spotify previous",
+		"format": ""
+	},
+
+  	"custom/play-pause": {
+  	  "format": "{}",
+  	  "return-type": "json",
+	  "on-click": "playerctl --player=spotify play-pause",
+  	  "exec": "waybar-module-music --whitelist 'spotify' --format '%icon%'"
+  	},
+
+	"custom/next": {
+	  	"on-click": "playerctl --player=spotify next",
+		"format": ""
+	},
+
+
+	"hyprland/window": {
+		"format": "{class}",
+		// "separate-outputs":
+		"rewrite": {"zen": "Zen Browser", "kitty": "Terminal", "spotify": "Spotify"},
+		"icon": true,
+		// "icon-size":
+		// "min-length":
+		// "max-length":
+		// "tooltip":
+		"swap-icon-label": false
+		// "expand":
+	},
+
+
+	"hyprland/workspaces": {
+		// "active-only":
+		// "hide-active":
+		// "all-outputs":
+		"format": "{icon}",
+		"format-icons": {
+			"active": "󰈸",
+			"default": ""
+		}},
+
+
+
+    "keyboard-state": {
+        "numlock": true,
+        "capslock": true,
+        "format": "{name} {icon}",
+        "format-icons": {
+            "locked": "",
+            "unlocked": ""
+        }
+    },
+    "wlr/mode": {
+        "format": "<span style=\"italic\">{}</span>"
+    },
+    "wlr/scratchpad": {
+        "format": "{icon} {count}",
+        "show-empty": false,
+        "format-icons": ["", ""],
+        "tooltip": true,
+        "tooltip-format": "{app}: {title}"
+    },
+    "tray": {
+        // "icon-size": 21,
+        "spacing": 10
+    },
+    "clock": {
+        // "timezone": "America/Asuncion",
+        "format": "{:%H:%M} ",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format-alt": "{:%Y-%m-%d}"
+    },
+    "cpu": {
+        "format": "{usage}% ",
+        "tooltip": false
+    },
+    "memory": {
+        "format": "{}% "
+    },
+    "temperature": {
+        // "thermal-zone": 2,
+        // "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+        "critical-threshold": 80,
+        // "format-critical": "{temperatureC}°C {icon}",
+        "format": "{temperatureC}°C {icon}",
+        "format-icons": [""]
+    },
+    "network": {
+        // "interface": "wlp2*", // (Optional) To force the use of this interface
+        "format-wifi": "{essid} ({signalStrength}%) ",
+        "format-ethernet": "{ipaddr}/{cidr} ",
+        "tooltip-format": "{ifname} via {gwaddr} ",
+        "format-linked": "{ifname} (No IP) ",
+        "format-disconnected": "Disconnected ⚠",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}"
+    },
+  	"custom/music": {
+  	  "format": "{}",
+  	  "return-type": "json",
+  	  "exec": "waybar-module-music --whitelist 'spotify' --format '  %artist% - %title%' --marquee --title-width 15 --effect-speed 200"
+  	},
+
+	"custom/pipewire": {
+        "exec": "pw-volume status",
+    	"return-type": "json",
+    	"interval": "once",
+    	"signal": 8,
+    	"format": "{percentage} {icon}",
+    	"format-icons": {
+        "mute": "",
+        "default": ["󰕿", "󰖀", "󰕾"]
+        }
+	},
+
+  "custom/notification": {
+    "tooltip": true,
+    "format": "<span size='16pt'>{icon}</span>",
+    "format-icons": {
+      "notification": "󱅫",
+      "none": "󰂜",
+      "dnd-notification": "󰂠",
+      "dnd-none": "󰪓",
+      "inhibited-notification": "󰂛",
+      "inhibited-none": "󰪑",
+      "dnd-inhibited-notification": "󰂛",
+      "dnd-inhibited-none": "󰪑"
+    },
+    "return-type": "json",
+    "exec-if": "which swaync-client",
+    "exec": "swaync-client -swb",
+    "on-click": "swaync-client -t -sw",
+    "on-click-right": "swaync-client -d -sw",
+    "escape": true
+  },
+}
