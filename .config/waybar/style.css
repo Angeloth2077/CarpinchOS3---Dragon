@@ -61,9 +61,8 @@ window#waybar {
 #custom-dragon {
   color: @activWorkspace;
   font-size: 21px;
-  padding-left: 20px;
-  padding-right: 20px;
   background-color: @dark;
+  padding-left: 8px;
 }
 
 
@@ -136,9 +135,8 @@ pkill -USR2 waybar
 #custom-div_left_solid_dark1 {
     color: @dark;
     font-size: 21px;
-    margin-left: 20px;
-    margin-right: -10px;
     padding: 0;
+    margin-left: 10px;
 }
 #custom-div_left_solid_dark2 {
     color: @dark;
@@ -180,10 +178,12 @@ pkill -USR2 waybar
 #custom-back {
     background-color: @dark;
     padding: 0 5px;
+    color: @spotify-accent;
 }
 #custom-play-pause {
     background-color: @dark;
     padding: 0 10px;
+    color: @spotify-accent;
 }
 #custom-play-pause.stopped {
     color: @dark;
@@ -191,6 +191,7 @@ pkill -USR2 waybar
 #custom-next {
     background-color: @dark;
     padding: 0 5px;
+    color: @spotify-accent;
 }
 #custom-wayves {
     background-color: @blur;
@@ -207,7 +208,6 @@ pkill -USR2 waybar
 
 #workspaces {
     background-color: @dark;
-    margin-left: -18px;
 }
 #workspaces button.active label {
     color: @activWorkspace;
@@ -234,7 +234,7 @@ window#waybar.hidden {
 }
 #pulseaudio {
     background-color: @alt1;
-    padding-right: 20px;
+    padding: 0 20px;
 }
 #clock {
   background-color: @alt2;

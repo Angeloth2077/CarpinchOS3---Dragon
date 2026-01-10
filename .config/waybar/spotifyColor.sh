@@ -8,7 +8,7 @@ CACHE="$HOME/.config/waybar/.last_color"
 
 HEX=$(magick "$IMAGE" \
   -colorspace HSL \
-  -channel S -evaluate multiply 2.50 \
+  -channel S -evaluate multiply 1.50 \
   -channel L -evaluate multiply 2.00 \
   -colorspace sRGB \
   -colors 1 \

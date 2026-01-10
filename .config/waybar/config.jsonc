@@ -95,7 +95,7 @@
 		"tooltip": false
 	},
 "custom/dragon": {
-		"format": "",
+		"format": " ",
 		"tooltip": false
 	},
 
@@ -177,7 +177,7 @@
    
 
 "custom/spotify-color": {
-  "exec": "~/.config/waybar/spotifyColor.sh",
+  "exec": "$HOME/.config/waybar/spotifyColor.sh",
   "interval": 1,
   "format": ""
 },
